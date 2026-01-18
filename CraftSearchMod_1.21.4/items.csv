@@ -1,0 +1,429 @@
+name_ru,recipe_id,item_id,recipe_slot
+Садовые ножницы,df_shears,minecraft:iron_sword,28
+Кожанный кошель,bag,minecraft:paper,0
+Леденящий ужас,pale_art,minecraft:paper,24
+Бледно-дубовый стул,seat_pale,minecraft:paper,19
+Соляной блок,salt1,minecraft:paper,5
+Бургер с курицей,burger1,minecraft:paper,25
+Бургер с говядиной,burger2,minecraft:paper,26
+Пескосоляная смесь,salt2,minecraft:paper,6
+Фишбургер,burger3,minecraft:paper,27
+Соляная лампа,salt3,minecraft:paper,7
+Одержимая статуя,pyro_statue,minecraft:paper,6
+Боевой серп,serp,minecraft:netherite_sword,20
+Чёрный краситель,up_wither3,minecraft:black_dye,14
+Сырный попкорн,corn4,minecraft:paper,18
+Мешочек с эссенцией иссушения,up_wither1,minecraft:paper,12
+Карамельный попкорн,corn3,minecraft:paper,17
+Иссушенная костная мука,up_wither2,minecraft:paper,13
+Попкорн,corn2,minecraft:paper,16
+Зёрна кукурузы,corn1,minecraft:sugar,19
+Связка рогоза,rogoz_block,minecraft:paper,39
+Блок темплия,temp2,minecraft:paper,13
+Осколок темплия,temp3,minecraft:paper,14
+Темплиевый песок,temp1,minecraft:paper,11
+Холодник,beetroot_soup,minecraft:beetroot_soup,4
+Осиновый фонарь,osina4,minecraft:paper,19
+Осиновый ящик,osina3,minecraft:paper,18
+Осиновая мозаика,osina2,minecraft:paper,17
+Осиновые доски,osina1,minecraft:paper,16
+Аметистовая стамеска ꑁ,amethyst_chisel,minecraft:paper,10
+Карамельное мороженное,icecream1,minecraft:mushroom_stew,28
+Мороженное,icecream2,minecraft:mushroom_stew,29
+Тёмно-дубовый стул,seat_dark,minecraft:paper,16
+Мороженное с голубикой,icecream3,minecraft:mushroom_stew,30
+Вишневое мороженное,icecream4,minecraft:mushroom_stew,31
+Картофельный кубик,potato1,minecraft:paper,2
+Мороженное из морошки,icecream5,minecraft:mushroom_stew,32
+Мороженное c шоколадной крошкой,icecream6,minecraft:mushroom_stew,33
+Святая кирка ꑁ,toolf1,minecraft:netherite_pickaxe,13
+Корзинка кожевника,dublenko,minecraft:paper,2
+Святая мотыга ꑁ,toolf4,minecraft:netherite_hoe,16
+Святой меч ꑁ,toolf5,minecraft:netherite_sword,17
+Святой топор ꑁ,toolf2,minecraft:netherite_axe,14
+Святая лопата ꑁ,toolf3,minecraft:netherite_shovel,15
+Потресканные известняковые кирпичи,limestone_cracked,minecraft:paper,30
+ꐣ Бабочка монарх,bf1,minecraft:paper,13
+Бабочка монарх в банке,bf3,minecraft:paper,15
+Хитин бабочки монарха,bf2,minecraft:paper,14
+Свисающий темплий,temp6,minecraft:paper,15
+Пушистый свисающий темплий,temp7,minecraft:paper,16
+Темплиевый песок,temp4,minecraft:paper,12
+Темплиевая почва,temp8,minecraft:paper,17
+Рогозовый настил,rogoz_bed,minecraft:paper,41
+Пиглинская сума,soul_bag,minecraft:paper,1
+Слиток тёмной стали,df_ingot,minecraft:paper,31
+Позолоченный бумажный фонарик,paper_lamp3,minecraft:paper,34
+Череп слухача,fossil_skull3,minecraft:paper,6
+Череп зубача,fossil_skull2,minecraft:paper,5
+Двойная костная мотыга,fossil_hoe,minecraft:netherite_hoe,13
+Мозаика из красного дуба,redw6,minecraft:paper,37
+Череп нюхача,fossil_skull4,minecraft:paper,7
+Каменные перчатки,pyro_arms,minecraft:iron_chestplate,7
+Череп зрила,fossil_skull1,minecraft:paper,4
+Красный бумажный фонарик,paper_lamp2,minecraft:paper,33
+Бумажный фонарик,paper_lamp1,minecraft:paper,32
+Тропический стул,seat_jungle,minecraft:paper,14
+Ящик из красного дуба,redw4,minecraft:paper,36
+Доски из красного дуба,redw1,minecraft:paper,35
+Хмуронитовая секира,sekira,minecraft:netherite_sword,21
+Кость динозавра,fossil_bone,minecraft:paper,11
+Амфибия окропления,saint_1,minecraft:paper,5
+Осиновый стул,chair_asp,minecraft:paper,33
+Клешня краба,crab1,minecraft:paper,34
+Крабовая кирка,crab2,minecraft:netherite_pickaxe,35
+Морская пучина,crab3,minecraft:paper,36
+Подожённый пух,rogoz_poof_flame,minecraft:paper,44
+Белый скорпион в банке,sk1,minecraft:paper,26
+Хитин белого скорпиона,sk3,minecraft:paper,28
+ꐤ Белый скорпион,sk2,minecraft:paper,27
+ꐥ Черный скорпион,sk5,minecraft:paper,30
+Чёрный скорпион в банке,sk4,minecraft:paper,29
+Красный скорпион в банке,sk7,minecraft:paper,25
+Хитин чёрного скорпиона,sk6,minecraft:paper,31
+Хитин красного скорпиона,sk9,minecraft:paper,33
+ꐤ Красный скорпион,sk8,minecraft:paper,32
+Лепидодендроновый стул,chair_pre,minecraft:paper,32
+Вишневый пирог,misc_food1,minecraft:pumpkin_pie,20
+Лимонад,misc_food2,minecraft:honey_bottle,21
+Бомбезный канабо,up2,minecraft:netherite_sword,5
+Скрытный канабо,up1,minecraft:netherite_sword,4
+Иссушающий сердцеед,up4,minecraft:netherite_axe,7
+Оппозитный сердцеед,up3,minecraft:netherite_axe,6
+Иссушающий боевой серп,up6,minecraft:netherite_sword,9
+Ядовитый боевой серп,up5,minecraft:netherite_sword,8
+Дробящий кинжал,up7,minecraft:netherite_sword,10
+Багровый стол,table13,minecraft:paper,2
+Искаженный стол,table14,minecraft:paper,3
+Морковный сок,carrot_juice,minecraft:honey_bottle,6
+Пальмовый стол,table15,minecraft:paper,4
+Лепидодендроновый стол,table16,minecraft:paper,5
+Булыжник,rock_1,minecraft:cobblestone,35
+Стол из бамбука,table17,minecraft:paper,6
+Резной сомнит,hollowmix5,minecraft:paper,34
+Низкий бамбуковый столик,table18,minecraft:paper,7
+Бамбуковый татами,table19,minecraft:paper,8
+Замшелая каменная кладка,rock_5,minecraft:paper,39
+Гнилой ивовый фонарь,rot4,minecraft:paper,27
+Тухлый дёрн,hollowmix1,minecraft:paper,30
+Потресканная каменная кладка,rock_4,minecraft:paper,38
+Гнилой ивовый ящик,rot3,minecraft:paper,26
+Тухломшелый сомнит,hollowmix2,minecraft:paper,31
+Каменная кладка,rock_3,minecraft:paper,37
+Полированный сомнит,hollowmix3,minecraft:paper,32
+Камушки,rock_2,minecraft:paper,36
+Сомнитовые кирпичи,hollowmix4,minecraft:paper,33
+Гнилая ивовая мозаика,rot2,minecraft:paper,25
+Гнилые ивовые доски,rot1,minecraft:paper,24
+Собиратель,auto_farmer,minecraft:structure_void,23
+Потресканные натёчные кирпичи,drip5,minecraft:paper,35
+Скрытный плащ,df_cape,minecraft:iron_chestplate,23
+Искаженный стул,seat_warped,minecraft:paper,23
+Пальмовая мозаика,palm2,minecraft:paper,12
+Пальмовый ящик,palm3,minecraft:paper,9
+Пальмовый фонарь,palm4,minecraft:paper,10
+Cтол из красного дуба,table10,minecraft:paper,44
+Стол из осины,table11,minecraft:paper,0
+Cтол из гнилой ивы,table12,minecraft:paper,1
+Натёчные кирпичи,drip3,minecraft:paper,33
+Резной натёчный камень,drip4,minecraft:paper,34
+Гладкий натёчный камень,drip1,minecraft:paper,31
+Полированный натёчный камень,drip2,minecraft:paper,32
+Медный шлем,copper_armor4,minecraft:iron_helmet,40
+Медный нагрудник,copper_armor3,minecraft:iron_chestplate,41
+Медные поножи,copper_armor2,minecraft:iron_leggings,42
+Медные ботинки,copper_armor1,minecraft:iron_boots,43
+Похлебка очищения,rot_pohlebka,minecraft:paper,22
+ꐥ Полый рогач,hbug3,minecraft:paper,29
+Полый рогач в банке,hbug2,minecraft:paper,28
+Хитин полого рогача,hbug1,minecraft:paper,27
+Стол из тёмного дуба,table5,minecraft:paper,39
+Стол из акации,table4,minecraft:paper,38
+Посох друида,birch_rod,minecraft:paper,44
+Тропический стол,table3,minecraft:paper,37
+Мангровый стол,table2,minecraft:paper,36
+Удочка ,fishing_hook2,minecraft:fishing_rod,9
+Алмазный крючок,fishing_hook3,minecraft:paper,10
+Теневое полено,pale_poleno,minecraft:paper,26
+Железный крючок,fishing_hook1,minecraft:paper,8
+Багровый стул,seat_crimson,minecraft:paper,22
+Удочка ,fishing_hook6,minecraft:fishing_rod,13
+Бледный стол,table9,minecraft:paper,43
+Еловый стол,table8,minecraft:paper,42
+Стол исследователя ꑁ,table,minecraft:paper,3
+Удочка ,fishing_hook4,minecraft:fishing_rod,11
+Стол из березы,table7,minecraft:paper,41
+Незеритовый крючок,fishing_hook5,minecraft:paper,12
+Дубовый стол,table6,minecraft:paper,40
+Мешочек с биомом «Лес»,bundle_2,minecraft:paper,40
+Мешочек с биомом «Равнины»,bundle_1,minecraft:paper,39
+Мешочек с биомом «Березовый лес»,bundle_4,minecraft:paper,42
+Мешочек с биомом «Осенний лес»,bundle_3,minecraft:paper,41
+Пальмовые доски,palm1,minecraft:paper,11
+Мешочек с биомом «Саванна»,bundle_6,minecraft:paper,44
+Мешочек с биомом «Джунгли»,bundle_5,minecraft:paper,43
+Мешочек с биомом «Пустыня»,bundle_7,minecraft:paper,0
+Пустой рассадник монстров,spawner,minecraft:spawner,3
+Теневитовые кирпичи,shadow2,minecraft:paper,43
+Резной теневит,shadow3,minecraft:paper,44
+Гладкий теневит,shadow1,minecraft:paper,42
+Тене-тухлое кресло,shadow6,minecraft:paper,2
+Теневая люстра,shadow7,minecraft:paper,3
+Хитин артроплевры,hitin_art,minecraft:paper,26
+Теневой стол,shadow4,minecraft:paper,0
+Тене-сомнитное кресло,shadow5,minecraft:paper,1
+Красно-дубовый стул,seat_redwood,minecraft:paper,20
+Сачок ꑁ,net,minecraft:paper,1
+Медная пуля,copper_bullet,minecraft:paper,37
+Хитин темпоносика,tempb_1,minecraft:paper,34
+Темпоносик в банке,tempb_2,minecraft:paper,35
+ꐤ Темпоносик,tempb_3,minecraft:paper,36
+Кусочек алмаза,diamond_2,minecraft:paper,34
+Алмаз,diamond_1,minecraft:diamond,33
+Алмазные ботинки,diamond_6,minecraft:diamond_boots,27
+Алмазные поножи,diamond_5,minecraft:diamond_leggings,26
+Алмазный нагрудник,diamond_4,minecraft:diamond_chestplate,25
+Алмазный шлем,diamond_3,minecraft:diamond_helmet,24
+Алмазный топор,diamond_9,minecraft:diamond_axe,30
+Алмазная кирка,diamond_8,minecraft:diamond_pickaxe,29
+Алмазный меч,diamond_7,minecraft:diamond_sword,28
+Чак-чак,chakchak1,minecraft:paper,3
+Хитин мотылька,moles3,minecraft:paper,8
+ꐤ Мотылек,moles2,minecraft:paper,7
+Мотылек в банке,moles1,minecraft:paper,6
+Скачок,amethyst_sharper1,minecraft:netherite_sword,15
+Резной сёдзи,seji5,minecraft:paper,13
+Манекен,dummy1,minecraft:paper,26
+Боксерская груша,grusha,minecraft:structure_void,4
+Щитковая черепица,dummy2,minecraft:paper,27
+Щитковые кирпичи,dummy3,minecraft:paper,28
+Сёдзи,seji1,minecraft:paper,9
+Синяя щитковая черепица,dummy4,minecraft:paper,29
+Раскрашенный сёдзи,seji2,minecraft:paper,10
+Синие щитковые кирпичи,dummy5,minecraft:paper,30
+Сёдзи с делениями,seji3,minecraft:paper,11
+Чёрная щитковая черепица,dummy6,minecraft:paper,31
+Раскрашенный cёдзи с делениями,seji4,minecraft:paper,12
+Чёрные щитковые кирпичи,dummy7,minecraft:paper,32
+Сито с золотыми нитями ꑁ,sito_gold,minecraft:paper,17
+Красная щитковая черепица,dummy8,minecraft:paper,33
+Красные щитковые кирпичи,dummy9,minecraft:paper,34
+Шлем из тёмной стали,stal4,minecraft:iron_helmet,33
+Мангровый стул,seat_mangr,minecraft:paper,17
+Полекс,df_polex,minecraft:iron_sword,29
+Поножи из тёмной стали,stal2,minecraft:iron_leggings,35
+Темпонитовые кирпичи,templiyblock3,minecraft:paper,41
+Нагрудник из тёмной стали,stal3,minecraft:iron_chestplate,34
+Гладкий темпонит,templiyblock2,minecraft:paper,40
+Блок темпонита,templiyblock1,minecraft:paper,39
+Сапоги из тёмной стали,stal1,minecraft:iron_boots,36
+Кирка души ꑁ,tools1,minecraft:netherite_pickaxe,8
+Древнейший хитин,fossil_hitin,minecraft:paper,12
+Топор души ꑁ,tools2,minecraft:netherite_axe,9
+Оппозитный меч ꑁ,tools5,minecraft:netherite_sword,12
+Лопата души ꑁ,tools3,minecraft:netherite_shovel,10
+Мотыга души ꑁ,tools4,minecraft:netherite_hoe,11
+Голубой сыр,cheese3,minecraft:baked_potato,10
+Козий сыр,cheese2,minecraft:baked_potato,9
+Сыр чеддер,cheese1,minecraft:baked_potato,8
+Эхо бутылочка ꑁ,echo_botle1,minecraft:stone_sword,2
+Слой пыли,dust1,minecraft:paper,35
+Хитин цикады,bugs2,minecraft:paper,24
+Карамельное печенье,caramel2,minecraft:cookie,22
+Хитин кузнечика,bugs1,minecraft:paper,21
+Карамель,caramel1,minecraft:cookie,19
+ꐣ Цикада,bugs6,minecraft:paper,22
+ꐣ Кузнечик,bugs5,minecraft:paper,20
+Кузнечик в банке,bugs4,minecraft:paper,19
+Карамельные ягоды,caramel4,minecraft:sweet_berries,24
+Цикада в банке,bugs3,minecraft:paper,23
+Карамельное яблоко,caramel3,minecraft:apple,23
+Аметистовый порошок,allay3,minecraft:paper,8
+Пузырек взрывной смеси,allay4,minecraft:paper,9
+Утренняя звезда,morgen,minecraft:netherite_sword,19
+Кристалл заточения,allay1,minecraft:paper,4
+Аметистовая кирка,allay2,minecraft:iron_pickaxe,7
+Шлем души ꑁ,soul1,minecraft:netherite_helmet,27
+Нагрудник души ꑁ,soul2,minecraft:netherite_chestplate,28
+Запечёная свёкла,beetroot_no,minecraft:paper,6
+Самый мощный клей во вселенной,up_clue,minecraft:paper,11
+Известняковая плитка,limestone_2,minecraft:paper,28
+Ящик из лепидодендрона,prew3,minecraft:paper,14
+Известняковые кирпичи,limestone_1,minecraft:paper,27
+Мозаика из лепидодендрона,prew2,minecraft:paper,13
+Мятный леденец,mint2,minecraft:paper,5
+Доски из лепидодендрона,prew1,minecraft:paper,12
+Осиновый кол,df_kol,minecraft:paper,20
+Известняковая колонна,limestone_4,minecraft:paper,31
+Резной известняк,limestone_3,minecraft:paper,29
+Поножи души ꑁ,soul3,minecraft:netherite_leggings,29
+Алмазная мотыга,diamond_11,minecraft:diamond_hoe,32
+Ботинки души ꑁ,soul5,minecraft:netherite_boots,30
+Алмазная лопата,diamond_10,minecraft:diamond_shovel,31
+Хитин жука навозника,sv2,minecraft:paper,20
+ꐣ Жук навозник,sv1,minecraft:paper,19
+Жук навозник в банке,sv3,minecraft:paper,21
+Голубой краситель,mint1,minecraft:light_blue_dye,4
+Амонитовый шлем,fossil3,minecraft:iron_helmet,10
+ꐦ Гиродус,fossil2,minecraft:paper,9
+Детектор аномалий,detect_ano,minecraft:paper,5
+Талисман хищника,fossil1,minecraft:paper,8
+Живое эхо ꑁ,echo_fix,minecraft:paper,25
+Кольчуга,hcha4,minecraft:chainmail_chestplate,15
+Кольчужные поножи,hcha5,minecraft:chainmail_leggings,16
+Кольчужные ботинки,hcha6,minecraft:chainmail_boots,17
+Асфальт,asphalt,minecraft:structure_void,22
+Колчан,hcha7,minecraft:paper,0
+Плотный песок душ,soul_1,minecraft:paper,15
+Сияющий плотный песок душ,soul_2,minecraft:paper,16
+Кирпичи душ,soul_3,minecraft:paper,17
+Сияющие кирпичи душ,soul_4,minecraft:paper,18
+Пылевые корни,dust2,minecraft:paper,36
+Кладка душ,soul_5,minecraft:paper,19
+Раскидистые пылевые корни,dust3,minecraft:paper,37
+Кладка душ,soul_6,minecraft:paper,20
+Полированный блок пыли,dust4,minecraft:paper,38
+Посох некроманта,soul_7,minecraft:paper,21
+Пыльные кирпичи,dust5,minecraft:paper,39
+Кладкофрукт в стекле,soul_8,minecraft:paper,22
+Пыльная плитка,dust6,minecraft:paper,40
+Искрящаяся душа,soul_9,minecraft:paper,23
+Пыльная трава,dust7,minecraft:paper,41
+Еловый стул,seat_spruce,minecraft:paper,12
+Крысиный амулет,df_rat,minecraft:paper,30
+Пальмовый стул,chair_palm,minecraft:paper,34
+Дубовый стул,seat_oak,minecraft:paper,11
+Звено цепи,hcha1,minecraft:paper,12
+Цепь,hcha2,minecraft:chain,13
+Койф,hcha3,minecraft:chainmail_helmet,14
+Кольцо вампира,df_ring,minecraft:paper,32
+Подсвечник,stone9,minecraft:paper,44
+Меч проводник,copper_sword,minecraft:iron_sword,38
+Глубинносланцевый стул,stone5,minecraft:paper,41
+Глубинносланцевый стол,stone6,minecraft:paper,42
+Подсвечник души,stone7,minecraft:paper,43
+Аттрактор,rogad1,minecraft:paper,6
+Каменный стул,stone1,minecraft:paper,37
+Каменный стол,stone2,minecraft:paper,38
+Туфовый стул,stone3,minecraft:paper,39
+Туфовый стол,stone4,minecraft:paper,40
+Махолёт,ornitopter1,minecraft:elytra,1
+Фонарь из лепидодендрона,prew4,minecraft:paper,15
+Фонарь из красного дуба,redw10,minecraft:paper,38
+Вишнёвый стул,seat_cherry,minecraft:paper,18
+Пироксинитовый подсвечник,stone10,minecraft:paper,0
+Квас,kvas,minecraft:honey_bottle,5
+ꐥ Прятунчик,fb1,minecraft:paper,22
+Прятунчик в банке,fb3,minecraft:paper,24
+Хитин прятунчика,fb2,minecraft:paper,23
+Апстоун,kurai1,minecraft:paper,23
+Блок мяса,meat_1,minecraft:paper,28
+Мясные кирпичи,meat_3,minecraft:paper,30
+Гладкий блок мяса,meat_2,minecraft:paper,29
+Картофельные чипсы,farm_chips2,minecraft:paper,5
+Картофельные чипсы,farm_chips1,minecraft:paper,1
+Аметистовая рамка,invisible_frame,minecraft:item_frame,1
+Эхо шлем ꑁ,echo6,minecraft:netherite_helmet,41
+Эхо нагрудник ꑁ,echo5,minecraft:netherite_chestplate,42
+Пурпурный настенный факел,pyro_block5,minecraft:paper,5
+Живое эхо ꑁ,echo2,minecraft:paper,40
+Резной полированный пироксинит,pyro_block4,minecraft:paper,4
+Эхо поножи ꑁ,echo4,minecraft:netherite_leggings,43
+Эхо ботинки ꑁ,echo3,minecraft:netherite_boots,44
+Акациевый стул,seat_acacia,minecraft:paper,15
+Длинный костяной клинок,fossil_sword,minecraft:netherite_sword,15
+Полированный пироксинит,pyro_block1,minecraft:paper,1
+Пироксинитовая колонна,pyro_block3,minecraft:paper,3
+Пироксинитовые кирпичи,pyro_block2,minecraft:paper,2
+Настой на морошке,cloudberry_potion,minecraft:paper,14
+Ушная сера,wax2,minecraft:paper,25
+Ватная палочка,wax1,minecraft:paper,24
+Путеводный камень ꑁ,waystone,minecraft:paper,3
+Кожанно-кольчужные ботинки,chain4,minecraft:iron_boots,11
+Кожанно-кольчужные поножи,chain3,minecraft:iron_leggings,20
+Кожанно-кольчужный нагрудник,chain2,minecraft:iron_chestplate,19
+Вневременной корм,temp10,minecraft:paper,18
+Кожанно-кольчужный шлем,chain1,minecraft:iron_helmet,18
+Бревно лепидодендрона,fossil_wood,minecraft:paper,16
+Мерзкие шорты,waxarmor2,minecraft:netherite_leggings,41
+Мерзкие каблуки,waxarmor1,minecraft:netherite_boots,40
+Мерзкий шлем,waxarmor4,minecraft:netherite_helmet,43
+Мерзкий топ,waxarmor3,minecraft:netherite_chestplate,42
+Запечёная свёкла,beetroot_show,minecraft:paper,0
+Контракт на гниение,rot_contract,minecraft:paper,21
+Кукурузный хлеб,corn_bread,minecraft:paper,20
+Сито ꑁ,sito,minecraft:paper,2
+Сачок-Мухоловка,fossil_net,minecraft:paper,14
+Святая вода,salt_saint,minecraft:paper,11
+Незеритовый стержень,stick1,minecraft:paper,38
+Бутылочка гематогена,mos3,minecraft:paper,16
+Лосиный ободок,mos2,minecraft:paper,15
+Настенные рога,mos1,minecraft:paper,14
+Тёмный стержень,stick2,minecraft:paper,39
+Божественный трюфель ꑁ,trufl6,minecraft:paper,22
+Коричневый краситель,trufl5,minecraft:brown_dye,21
+Грозовой нагрудник,heavy4,minecraft:iron_chestplate,0
+Грозовой шлем,heavy3,minecraft:iron_helmet,44
+Грозовые ботинки,heavy6,minecraft:iron_boots,2
+Хитин морфо бабочки,bfb2,minecraft:paper,17
+Вишневый веер,cherry_1,minecraft:stone_sword,25
+Грозовые поножи,heavy5,minecraft:iron_leggings,1
+Морфо бабочка в банке,bfb3,minecraft:paper,18
+Ушки черрита,cherry_3,minecraft:paper,27
+ꐤ Морфо бабочка,bfb1,minecraft:paper,16
+Кирка спокойствия,cherry_2,minecraft:iron_pickaxe,26
+Мясная плитка,meat_4,minecraft:paper,31
+Тяжелая пластина,heavy1,minecraft:paper,3
+Эхо-Мотыга ꑁ,toolse5,minecraft:netherite_hoe,22
+Тухлая мозаика,hollowod3,minecraft:paper,8
+Эхо-Лопата ꑁ,toolse4,minecraft:netherite_shovel,21
+Тухлые доски,hollowod2,minecraft:paper,7
+Эхо-топор ꑁ,toolse3,minecraft:netherite_axe,20
+Тухлые доски,hollowod1,minecraft:paper,6
+Эхо кирка ꑁ,toolse2,minecraft:netherite_pickaxe,19
+Святые ботинки ꑁ,saint_armor1,minecraft:netherite_boots,4
+Святые поножи ꑁ,saint_armor2,minecraft:netherite_leggings,3
+Святой нагрудник ꑁ,saint_armor3,minecraft:netherite_chestplate,2
+Святой шлем ꑁ,saint_armor4,minecraft:netherite_helmet,1
+Пух рогоза,rogoz_poof,minecraft:paper,0
+Эхо-меч ꑁ,toolse1,minecraft:netherite_sword,18
+Незеритовый кастет,brass2,minecraft:paper,38
+Бамбуковый стул,seat_bamboo,minecraft:paper,21
+Алмазный кастет,brass1,minecraft:paper,37
+Гнилой стул,chair_rot,minecraft:paper,35
+Пластинка,birch_disc,minecraft:paper,0
+Незеритовый магнит,soul_91,minecraft:paper,24
+Тухлый ящик,hollowod5,minecraft:paper,10
+Тухлый фонарь,hollowod4,minecraft:paper,9
+Берёзовый стул,seat_birch,minecraft:paper,13
+Банный веник,birch_1,minecraft:paper,42
+Бутылка ядовитой смолы,birch_2,minecraft:paper,43
+Трекер урона,copper_tracker,minecraft:paper,39
+Коврик из рогоза,rogoz_carpet,minecraft:paper,40
+Рвущий кинжал,tears3,minecraft:netherite_sword,37
+Кирка-тягун,tears2,minecraft:netherite_pickaxe,36
+Присасыватель,tears1,minecraft:paper,35
+Грозный канабо,kanabo,minecraft:netherite_sword,18
+Сердцеед,pale_axe,minecraft:netherite_axe,25
+Ржаная булочка,rozh_1,minecraft:paper,2
+Шипастый браслет,pyro_braclet,minecraft:paper,8
+Дикая рожь,rozh_3,minecraft:paper,4
+Блок соломы,rozh_2,minecraft:paper,3
+Сито с шёлковыми нитями ꑁ,sito_silk,minecraft:paper,18
+Морковный пирог,carrot_pie,minecraft:paper,7
+Лавочка,furniture_2,minecraft:paper,10
+Любой краситель,weird2,minecraft:paper,22
+Мусорное ведро,furniture_1,minecraft:paper,9
+Травяной чай,weird1,minecraft:honey_bottle,21
+Луговая трава,weird4,minecraft:paper,24
+Густая луговая трава,weird3,minecraft:paper,23
+Коврик-газон,weird6,minecraft:paper,26
+Цветущая луговая трава,weird5,minecraft:paper,25
+Пушистый коврик,rogoz_poof_carpet,minecraft:paper,43
+Хмуронитовый слиток,hmur1,minecraft:paper,7
+Блок пуха,rogoz_poof_block,minecraft:paper,42
+Кошмарный махолёт,skalio1,minecraft:elytra,44
+Полированный кальцит,calcite1,minecraft:paper,36
+Кальцитовые кирпичи,calcite2,minecraft:paper,37
+Резной кальцит,calcite3,minecraft:paper,38
+Хмуронитовый слиток,hmur2,minecraft:paper,17

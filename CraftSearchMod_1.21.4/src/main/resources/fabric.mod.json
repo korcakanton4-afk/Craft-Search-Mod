@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "craftsearch",
+  "version": "${version}",
+  "name": "Craft Search",
+  "description": "• Поиск крафта по предмету\nНаведи курсор на предмет и нажми горячую клавишу.\n\n• Поиск через команду\n/craft search <название предмета>\n\n• Сканирование крафтов сервера\n/craft scanall\nБЕЗ ЭТОГО МОД РАБОТАТЬ НЕ БУДЕТ\n\n• Обновление списка крафтов\n/craft reload\nБЕЗ ЭТОГО ТОЖЕ\n\nВажно:\nПри первом входе обязательно выполните команду\n/craft scanall — на момент 18.01.2026 должно быть найдено 428 крафтов.\nПосле завершения сканирования обновите список командой\n/craft reload.\n\nGitHub:\nhttps://github.com/korcakanton4-afk/Craft-Search-mod",
+  "authors": [
+    "Xx_space_xX1"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/craftsearch/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.craftsearch.CraftSearchClient"
+    ],
+    "modmenu": [
+      "com.example.craftsearch.CraftSearchModMenu"
+    ]
+  },
+  "mixins": [
+    "craftsearch.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "1.21.4",
+    "fabric-api": "*"
+  }
+}
